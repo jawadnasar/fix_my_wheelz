@@ -1,0 +1,92 @@
+/* Fix My Wheelz admin colour layer. Loaded after the base admin theme. */
+
+:root {
+    --wheelz-red: #A91D2A;
+    --wheelz-ink: #171717;
+    --wheelz-paper: #F4F1EC;
+}
+
+body {
+    background: var(--wheelz-paper);
+    color: #2c2c2c;
+    font-family: "Outfit", "Segoe UI", sans-serif;
+}
+
+a {
+    color: var(--wheelz-red);
+}
+
+a:hover {
+    color: var(--wheelz-ink);
+}
+
+.header {
+    border-bottom: 3px solid var(--wheelz-red);
+    box-shadow: none;
+}
+
+.header .toggle-sidebar-btn,
+.header .search-form button,
+.header .search-form button i {
+    color: var(--wheelz-ink);
+}
+
+.sidebar {
+    background: var(--wheelz-ink);
+    box-shadow: none;
+}
+
+.sidebar-nav .nav-heading {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.sidebar-nav .nav-link,
+.sidebar-nav .nav-link.collapsed {
+    color: rgba(255, 255, 255, 0.82);
+    background: transparent;
+}
+
+.sidebar-nav .nav-link i,
+.sidebar-nav .nav-link.collapsed i {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+    color: #fff;
+    background: var(--wheelz-red);
+}
+
+.sidebar-nav .nav-link:hover i,
+.sidebar-nav .nav-link.active i {
+    color: #fff;
+}
+
+.pagetitle h1,
+.card-title {
+    color: var(--wheelz-ink);
+}
+
+.footer {
+    border-top: 3px solid var(--wheelz-red);
+    background: #fff;
+}
+
+.btn-primary,
+.btn-primary:focus {
+    background-color: var(--wheelz-red) !important;
+    border-color: var(--wheelz-red) !important;
+}
+
+.btn-primary:hover {
+    background-color: #b01e1e !important;
+    border-color: #b01e1e !important;
+}
+
+.bg-primary {
+    background-color: var(--wheelz-red) !important;
+}
+
+.text-primary {
+    color: var(--wheelz-red) !important;
+}
